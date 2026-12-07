@@ -1,0 +1,6 @@
+{
+  "name": "Боёк — Ош шаарындагы арт-терапия студиясы",
+  "description": "Ош шаарындагы (Кыргызстан) арт-терапия студиясы: жеке жана үй-бүлөлүк сессиялар, чопо, акварель, кийиз терапиясы, KGS баалар жана UTC+6 боюнча онлайн жазылуу.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
